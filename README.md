@@ -50,6 +50,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 
 ## 🧩 Skills
 
+- **[lleqsnoom/xskills](https://github.com/lleqsnoom/xskills)** ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)  
+  > Agent Skills pack explicitly tuned for smaller local and self-hosted models (under 40B). Every skill fits in a 4K context window. Zero-dependency npm package with 15+ production-ready skills following agentskills.io standard.
+
 - **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)  
   > The largest community-driven collection with 1000+ skills from official teams and contributors
 
@@ -67,6 +70,8 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 
 - **[tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills)** ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat)  
   > Validated registry with static analysis in CI/CD — security and quality focused
+- **[CodandoTV/awesome-ai-coding-assistants/skills/owasp-mobile-security](https://github.com/CodandoTV/awesome-ai-coding-assistants/skills/owasp-mobile-security/)** ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)  
+  > Essential resources for OWASP Mobile Security Project: best practices, testing methodologies, and security standards for mobile apps.
 
 ### By Platform
 
@@ -103,6 +108,12 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 
 - **[instructa/ai-prompts](https://github.com/instructa/ai-prompts)** ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat) ![windsurf](https://img.shields.io/badge/windsurf-00BFA5?style=flat)  
   > Ready-to-use prompts and rules for Cursor, Cline, Windsurf and GitHub Copilot
+
+- **[theodorecreatesco/vibe-coding-rules-starter](https://github.com/theodorecreatesco/vibe-coding-rules-starter)** ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![windsurf](https://img.shields.io/badge/windsurf-00BFA5?style=flat) ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat)
+  > Free MIT AGENTS.md, CLAUDE.md and always-on Cursor security rule so agents plan first, stay in scope, run real tests and keep secrets out of the repo (README also links an optional paid full kit).
+
+- **[Loadout](https://loadout-blush.vercel.app)** ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![windsurf](https://img.shields.io/badge/windsurf-00BFA5?style=flat) ![free](https://img.shields.io/badge/free-22C55E?style=flat)  
+  > Free + Pro version-pinned AI coding rule packs (Cursor, Copilot, Continue, Aider, Windsurf, Codex) so agents follow project conventions — Maker: Anthony Pan
 
 ---
 
@@ -175,6 +186,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 
 ### Skills & Config
 
+- **[AIPM](https://www.aipm-registry.com/)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white)  
+  > Registry and CLI for publishing, versioning and installing reusable AI skills across coding assistants
+
 - **[gotalab/skillport](https://github.com/gotalab/skillport)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat)  
   > CLI + MCP to manage and serve skills across any AI agent
 
@@ -186,6 +200,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 
 - **[Ducksss/codex-profiles](https://github.com/Ducksss/codex-profiles)** ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat)
   > Bash CLI helper for switching OpenAI Codex CLI/Desktop accounts with isolated `CODEX_HOME` profiles, Homebrew install and no token copying
+
+- **[TerminallyLazy/Tree-Ring-Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat)
+  > Local-first memory lifecycle CLI and SKILL.md guidance for agent recall, forgetting, audit and consolidation
 
 ### Observability
 
@@ -216,6 +233,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat)  
   > Google's open-source AI agent for the terminal
+
+- **[Sillage](https://github.com/MarlBurroW/sillage)** ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat)  
+  > Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine (the harness, without a terminal); persistent sessions, full-text search, an IDE panel and an installable PWA. Single Docker container.
 
 ---
 

@@ -204,6 +204,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 - **[TerminallyLazy/Tree-Ring-Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat)
   > Local-first memory lifecycle CLI and SKILL.md guidance for agent recall, forgetting, audit and consolidation
 
+- **[swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![free](https://img.shields.io/badge/free-22C55E?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![windsurf](https://img.shields.io/badge/windsurf-00BFA5?style=flat)  
+  > MCP server, Codex marketplace plugin, and agent skills connecting Claude Code, Codex CLI, Gemini Desktop, Cursor, and Windsurf in shared rooms without mixing keys
+
 ### Observability
 
 - **[luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![opencode](https://img.shields.io/badge/opencode-7C3AED?style=flat)

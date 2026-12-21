@@ -210,6 +210,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 - **[healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)** ![free](https://img.shields.io/badge/free-22C55E?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![windsurf](https://img.shields.io/badge/windsurf-00BFA5?style=flat)  
   > 5 installable `SKILL.md` clinical/nutrition agent skills (`npx skills add`), zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 12 read-only tools), 41 free WHO Asia-Pacific clinical calculators, and a 15-language health directory (CC BY 4.0)
 
+- **[AceDataCloud/Skills](https://github.com/AceDataCloud/Skills)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)
+  > Installable image, video and audio skills for Claude Code and Codex that document task retrieval and metered API usage
+
 ### Observability
 
 - **[luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![opencode](https://img.shields.io/badge/opencode-7C3AED?style=flat)

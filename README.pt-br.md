@@ -201,6 +201,8 @@ Só são adicionadas quando o suporte é confirmado. Veja [BADGES.md](BADGES.md)
 
 - **[AceDataCloud/Skills](https://github.com/AceDataCloud/Skills)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)
   > Skills instaláveis para Claude Code e Codex que geram imagens, vídeos e áudio, com instruções para consultar tarefas e usar a API cobrada por consumo
+- **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)  
+  > A7s Builder — instruções agent-native sob licença MIT (`START.md`, `AGENTS.md`, `CLAUDE.md`) e 9 workflows `SKILL.md` integrados para criar produtos full-stack em TanStack Start + Cloudflare Workers/D1/R2 com Claude Code e Codex (`cf` CLI; custos de nuvem, IA e pagamentos de terceiros são cobrados à parte)
 
 ### Observabilidade
 

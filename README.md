@@ -264,6 +264,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 ### Community
 > Have a video, post or talk on the topic? Open a PR and add it here!
 
+- **[Best Self-Hosted AI Coding Assistants in 2026](https://alexi.sh/ai/best-self-hosted-ai-coding-assistants-2026)**: comparison of AI coding assistants you can run on your own infrastructure.
+- **[Best Self-Hosted AI Code Review Tools in 2026](https://alexi.sh/ai/best-self-hosted-ai-code-review-2026)**: options for AI code review without sending code to a third party.
+
 ---
 
 > Contributions welcome! Open a PR to add new repos, tools or content.

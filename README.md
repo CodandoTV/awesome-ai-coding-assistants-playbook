@@ -215,6 +215,9 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 - **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)  
   > A7s Builder — MIT-licensed agent-native instructions (`START.md`, `AGENTS.md`, `CLAUDE.md`) and 9 bundled `SKILL.md` workflows for building full-stack TanStack Start + Cloudflare Workers/D1/R2 products with Claude Code and Codex (`cf` CLI; third-party cloud, AI, and payment fees billed separately)
 
+- **[mokean/agent-rules-studio](https://github.com/mokean/agent-rules-studio)** ![free](https://img.shields.io/badge/free-22C55E?style=flat) ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![copilot](https://img.shields.io/badge/copilot-0078D4?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat)  
+  > In-browser app that scores AGENTS.md, CLAUDE.md, Cursor .mdc and Copilot instruction files, flags contradictions and drift, and converts between formats; files stay in the browser (free audit and conversion, optional paid Pro)
+
 ### Observability
 
 - **[luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat) ![gemini](https://img.shields.io/badge/gemini-4285F4?style=flat) ![cursor](https://img.shields.io/badge/cursor-1A1A1A?style=flat&logoColor=white) ![opencode](https://img.shields.io/badge/opencode-7C3AED?style=flat)

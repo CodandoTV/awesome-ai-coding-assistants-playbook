@@ -215,7 +215,7 @@ Only added when official support is confirmed. See [BADGES.md](BADGES.md) for fu
 - **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![codex](https://img.shields.io/badge/codex-10A37F?style=flat)  
   > A7s Builder — MIT-licensed agent-native instructions (`START.md`, `AGENTS.md`, `CLAUDE.md`) and 9 bundled `SKILL.md` workflows for building full-stack TanStack Start + Cloudflare Workers/D1/R2 products with Claude Code and Codex (`cf` CLI; third-party cloud, AI, and payment fees billed separately)
 - **[AL-Global-Org/martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![paid](https://img.shields.io/badge/paid-EF4444?style=flat)  
-  > MIT Claude Code marketplace plugin and MCP endpoint for making images, video and voice-overs from 1,462 models, quoting a price before each call
+  > MIT Claude Code marketplace plugin and MCP endpoint for making images, video and voice-overs from one key, quoting a price before each call
 
 
 ### Observability

@@ -205,6 +205,8 @@ Só são adicionadas quando o suporte é confirmado. Veja [BADGES.md](BADGES.md)
   > A7s Builder — instruções agent-native sob licença MIT (`START.md`, `AGENTS.md`, `CLAUDE.md`) e 9 workflows `SKILL.md` integrados para criar produtos full-stack em TanStack Start + Cloudflare Workers/D1/R2 com Claude Code e Codex (`cf` CLI; custos de nuvem, IA e pagamentos de terceiros são cobrados à parte)
 - **[AL-Global-Org/martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![paid](https://img.shields.io/badge/paid-EF4444?style=flat)  
   > Plugin de marketplace do Claude Code sob licença MIT e endpoint MCP para criar imagens, vídeos e narrações com uma única chave, com o preço cotado antes de cada chamada
+- **[whereisdw/claude-code-breaking-changes](https://github.com/whereisdw/claude-code-breaking-changes)** ![open source](https://img.shields.io/badge/open_source-0EA5E9?style=flat) ![claude](https://img.shields.io/badge/claude-FF6B35?style=flat) ![free](https://img.shields.io/badge/free-22C55E?style=flat)  
+  > `SKILL.md` somente leitura sob licença MIT para Claude Code que verifica breaking changes, novas flags e configurações obsoletas nos feeds oficiais de releases da Anthropic antes de atualizar
 
 ### Observabilidade
 
